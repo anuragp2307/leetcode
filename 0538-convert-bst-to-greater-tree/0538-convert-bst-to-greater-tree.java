@@ -29,7 +29,7 @@ class Solution {
             int data=arr.get(i).val;
             sum+=data;
             arr.get(i).val=sum;
-           // sum+=data;
+           // sum+=data; jab khudki value na leni ho to ye wala line bdd m lete strictly greater than ho to
         }
         return root;
     
