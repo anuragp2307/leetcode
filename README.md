@@ -367,6 +367,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0017-letter-combinations-of-a-phone-number](https://github.com/anuragp2307/leetcode/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0039-combination-sum](https://github.com/anuragp2307/leetcode/tree/main/0039-combination-sum/) | Medium |
 | [0051-n-queens](https://github.com/anuragp2307/leetcode/tree/main/0051-n-queens/) | Hard |
+| [0052-n-queens-ii](https://github.com/anuragp2307/leetcode/tree/main/0052-n-queens-ii/) | Hard |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -384,6 +385,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0051-n-queens](https://github.com/anuragp2307/leetcode/tree/main/0051-n-queens/) | Hard |
+| [0052-n-queens-ii](https://github.com/anuragp2307/leetcode/tree/main/0052-n-queens-ii/) | Hard |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
